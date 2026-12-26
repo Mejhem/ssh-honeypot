@@ -25,3 +25,13 @@ python3 honeypot.py
 
 ## Disclaimer
 Run only in an isolated environment you own.
+
+## Phase 2: Cowrie
+Installed Cowrie (pip, venv, dedicated unprivileged user) in the lab VM.
+It performs the full SSH key exchange, so it logs credentials, commands,
+and client fingerprints that my Phase 1 script could not capture.
+
+## Status
+- Phase 1: custom Python TCP honeypot (done)
+- Phase 2: Cowrie, tested locally (done)
+- Phase 3: log analysis, then VPS deployment
